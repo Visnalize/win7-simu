@@ -1,5 +1,61 @@
 [
   {
+    "id": "regional-pricing",
+    "type": "success",
+    "title": {
+      "en": "More affordable yearly and lifetime tiers",
+      "ar": "باقات سنوية ومدى الحياة بأسعار أقل",
+      "bn": "আরও সাশ্রয়ী বার্ষিক ও আজীবন প্যাকেজ",
+      "ca": "Plans anuals i de per vida més assequibles",
+      "de": "Günstigere Jahres- und Lifetime-Tarife",
+      "es": "Planes anuales y de por vida más asequibles",
+      "fa": "پلن‌های سالانه و مادام‌العمر مقرون‌به‌صرفه‌تر",
+      "fr": "Des formules annuelles et à vie plus abordables",
+      "hi": "अधिक किफ़ायती वार्षिक और लाइफटाइम प्लान",
+      "id": "Paket tahunan dan seumur hidup yang lebih terjangkau",
+      "it": "Piani annuali e a vita più convenienti",
+      "ja": "年間・買い切りプランがよりお手頃に",
+      "pl": "Tańsze plany roczne i dożywotnie",
+      "pt": "Planos anuais e vitalícios mais acessíveis",
+      "ru": "Более доступные годовые и пожизненные тарифы",
+      "th": "แพ็กเกจรายปีและตลอดชีพในราคาที่เข้าถึงง่ายขึ้น",
+      "tr": "Daha uygun fiyatlı yıllık ve ömür boyu paketler",
+      "uk": "Доступніші річні та довічні тарифи",
+      "vi": "Gói năm và trọn đời với giá dễ chịu hơn",
+      "zh-CN": "更实惠的年度和终身方案",
+      "zh-TW": "更實惠的年繳與終身方案"
+    },
+    "body": {
+      "en": "We're offering a new pricing for the yearly and lifetime tiers, tailored to fit your country's purchase power parity. Your chance to enjoy a full desktop experience of Windows 7 without any ads is now!",
+      "ar": "نقدّم أسعارًا جديدة للباقتين السنوية ومدى الحياة، مصمّمة لتناسب القوة الشرائية في بلدك. هذه فرصتك للاستمتاع بتجربة سطح مكتب Windows 7 كاملة بدون أي إعلانات!",
+      "bn": "আমরা বার্ষিক ও আজীবন প্যাকেজের জন্য নতুন মূল্য দিচ্ছি, যা আপনার দেশের ক্রয়ক্ষমতার সঙ্গে মানানসই। বিজ্ঞাপন ছাড়া Windows 7-এর সম্পূর্ণ ডেস্কটপ অভিজ্ঞতা উপভোগ করার সুযোগ এখনই!",
+      "ca": "Oferim nous preus per als plans anual i de per vida, adaptats a la paritat de poder adquisitiu del teu país. Ara és el moment de gaudir d'una experiència d'escriptori completa de Windows 7 sense cap anunci!",
+      "de": "Wir bieten neue Preise für die Jahres- und Lifetime-Tarife, abgestimmt auf die Kaufkraft in deinem Land. Jetzt ist deine Chance, das volle Desktop-Erlebnis von Windows 7 ganz ohne Werbung zu genießen!",
+      "es": "Ofrecemos nuevos precios para los planes anual y de por vida, adaptados a la paridad de poder adquisitivo de tu país. ¡Es tu oportunidad de disfrutar de la experiencia completa de escritorio de Windows 7 sin anuncios!",
+      "fa": "قیمت‌های جدیدی برای پلن‌های سالانه و مادام‌العمر ارائه کرده‌ایم که متناسب با برابری قدرت خرید کشور شماست. حالا فرصت شماست تا تجربه کامل دسکتاپ Windows 7 را بدون هیچ تبلیغی داشته باشید!",
+      "fr": "Nous proposons de nouveaux tarifs pour les formules annuelle et à vie, adaptés à la parité de pouvoir d'achat de votre pays. C'est le moment de profiter d'une expérience de bureau Windows 7 complète, sans aucune publicité !",
+      "hi": "हम वार्षिक और लाइफटाइम प्लान के लिए नई कीमतें दे रहे हैं, जो आपके देश की क्रय शक्ति समता के अनुसार तय की गई हैं। बिना किसी विज्ञापन के Windows 7 का पूरा डेस्कटॉप अनुभव लेने का यही मौका है!",
+      "id": "Kami menawarkan harga baru untuk paket tahunan dan seumur hidup, disesuaikan dengan paritas daya beli negaramu. Inilah kesempatanmu menikmati pengalaman desktop Windows 7 sepenuhnya tanpa iklan!",
+      "it": "Offriamo nuovi prezzi per i piani annuale e a vita, pensati per la parità del potere d'acquisto del tuo Paese. È il momento giusto per goderti l'esperienza desktop completa di Windows 7 senza pubblicità!",
+      "ja": "年間プランと買い切りプランに、お住まいの国の購買力平価に合わせた新しい価格をご用意しました。広告なしでWindows 7のデスクトップ体験をまるごと楽しむチャンスです！",
+      "pl": "Wprowadzamy nowe ceny planów rocznego i dożywotniego, dopasowane do siły nabywczej w Twoim kraju. To dobry moment, by cieszyć się pełnym pulpitem Windows 7 bez żadnych reklam!",
+      "pt": "Estamos oferecendo novos preços para os planos anual e vitalício, ajustados à paridade de poder de compra do seu país. Agora é a sua chance de aproveitar a experiência completa de desktop do Windows 7 sem anúncios!",
+      "ru": "Мы предлагаем новые цены на годовой и пожизненный тарифы с учётом паритета покупательной способности в вашей стране. Самое время насладиться полноценным рабочим столом Windows 7 без рекламы!",
+      "th": "เราปรับราคาใหม่สำหรับแพ็กเกจรายปีและตลอดชีพ ให้เหมาะกับกำลังซื้อในประเทศของคุณ นี่คือโอกาสที่จะเพลิดเพลินกับประสบการณ์เดสก์ท็อป Windows 7 แบบเต็มรูปแบบโดยไม่มีโฆษณา!",
+      "tr": "Yıllık ve ömür boyu paketler için ülkenizin satın alma gücü paritesine uygun yeni fiyatlar sunuyoruz. Windows 7'nin tam masaüstü deneyimini reklamsız yaşamanın tam zamanı!",
+      "uk": "Ми пропонуємо нові ціни на річний і довічний тарифи, адаптовані до паритету купівельної спроможності у вашій країні. Саме час насолодитися повноцінним робочим столом Windows 7 без реклами!",
+      "vi": "Chúng tôi áp dụng mức giá mới cho gói năm và gói trọn đời, phù hợp với sức mua tại quốc gia của bạn. Đây là cơ hội để bạn tận hưởng trọn vẹn trải nghiệm desktop Windows 7 mà không có quảng cáo!",
+      "zh-CN": "我们为年度和终身方案推出了新价格，按照你所在国家的购买力平价进行调整。现在正是无广告畅享完整 Windows 7 桌面体验的好时机！",
+      "zh-TW": "我們為年繳與終身方案推出新價格，依照你所在國家的購買力平價調整。現在正是無廣告暢享完整 Windows 7 桌面體驗的好時機！"
+    },
+    "target": {
+      "platform": [
+        "web"
+      ],
+      "maxVersion": "4.9.0"
+    }
+  },
+  {
     "id": "win7-simu-supporter",
     "type": "success",
     "title": {
