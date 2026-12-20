@@ -1,5 +1,61 @@
 [
   {
+    "id": "aero-home-2026-12",
+    "type": "success",
+    "title": {
+      "en": "You ask to have Win7 Simu as a launcher, we hear you!",
+      "ar": "لقد طلبتم Win7 Simu كمشغّل تطبيقات، وقد سمعناكم!",
+      "bn": "আপনারা Win7 Simu-কে লঞ্চার হিসেবে চেয়েছেন, আমরা শুনেছি!",
+      "ca": "Ens demaneu Win7 Simu com a llançador, i us hem escoltat!",
+      "de": "Ihr wolltet Win7 Simu als Launcher – wir haben zugehört!",
+      "es": "Pedís Win7 Simu como lanzador, ¡os hemos escuchado!",
+      "fa": "شما Win7 Simu را به‌عنوان لانچر خواستید، ما شنیدیم!",
+      "fr": "Vous demandez Win7 Simu comme lanceur, on vous a entendus !",
+      "hi": "आपने Win7 Simu को लॉन्चर के रूप में मांगा, हमने सुन लिया!",
+      "id": "Kamu minta Win7 Simu jadi launcher, kami dengarkan!",
+      "it": "Chiedete Win7 Simu come launcher, vi abbiamo ascoltato!",
+      "ja": "Win7 Simu をランチャーにしてほしいという声、届きました！",
+      "pl": "Prosiliście o Win7 Simu jako launcher — słyszymy was!",
+      "pt": "Vocês pediram o Win7 Simu como launcher, nós ouvimos!",
+      "ru": "Вы просили Win7 Simu в виде лаунчера — мы вас услышали!",
+      "th": "คุณอยากให้ Win7 Simu เป็นลันเชอร์ เราได้ยินแล้ว!",
+      "tr": "Win7 Simu'yu başlatıcı olarak istediniz, sizi duyduk!",
+      "uk": "Ви просили Win7 Simu як лаунчер — ми вас почули!",
+      "vi": "Bạn muốn Win7 Simu làm launcher, chúng tôi đã nghe thấy!",
+      "zh-CN": "你们希望把 Win7 Simu 做成启动器，我们听到了！",
+      "zh-TW": "你們希望把 Win7 Simu 做成啟動器，我們聽到了！"
+    },
+    "body": {
+      "en": "Introducing [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome), a small, light and fast Android app that brings you the frutiger aero desktop of Windows 7 to your home screen, with Start menu, taskbar, windows, File Explorer and many more useful apps for your productivity.",
+      "ar": "نقدّم لكم [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome)، تطبيق أندرويد صغير وخفيف وسريع يجلب سطح مكتب frutiger aero الخاص بنظام Windows 7 إلى شاشتك الرئيسية، مع قائمة ابدأ وشريط المهام والنوافذ ومستكشف الملفات والعديد من التطبيقات المفيدة لإنتاجيتك.",
+      "bn": "পরিচয় করিয়ে দিচ্ছি [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome), একটি ছোট, হালকা ও দ্রুতগতির Android অ্যাপ যা Windows 7-এর frutiger aero ডেস্কটপ আপনার হোম স্ক্রিনে এনে দেয় — Start মেনু, টাস্কবার, উইন্ডো, File Explorer এবং আপনার কাজের জন্য আরও অনেক দরকারি অ্যাপ সহ।",
+      "ca": "Us presentem [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome), una aplicació d'Android petita, lleugera i ràpida que porta l'escriptori frutiger aero de Windows 7 a la teva pantalla d'inici, amb menú Inici, barra de tasques, finestres, Explorador de fitxers i moltes més apps útils per a la teva productivitat.",
+      "de": "Wir stellen vor: [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome), eine kleine, leichte und schnelle Android-App, die den frutiger-aero-Desktop von Windows 7 auf deinen Startbildschirm bringt – mit Startmenü, Taskleiste, Fenstern, Datei-Explorer und vielen weiteren nützlichen Apps für deine Produktivität.",
+      "es": "Te presentamos [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome), una app de Android pequeña, ligera y rápida que lleva el escritorio frutiger aero de Windows 7 a tu pantalla de inicio, con menú Inicio, barra de tareas, ventanas, Explorador de archivos y muchas más apps útiles para tu productividad.",
+      "fa": "با [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome) آشنا شوید؛ یک اپ کوچک، سبک و سریع اندروید که دسکتاپ frutiger aero ویندوز ۷ را به صفحه اصلی شما می‌آورد، همراه با منوی Start، نوار وظیفه، پنجره‌ها، File Explorer و بسیاری اپ مفید دیگر برای بهره‌وری شما.",
+      "fr": "Voici [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome), une petite application Android légère et rapide qui amène le bureau frutiger aero de Windows 7 sur votre écran d'accueil, avec le menu Démarrer, la barre des tâches, les fenêtres, l'Explorateur de fichiers et bien d'autres applis utiles pour votre productivité.",
+      "hi": "पेश है [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome), एक छोटा, हल्का और तेज़ Android ऐप जो Windows 7 का frutiger aero डेस्कटॉप आपकी होम स्क्रीन पर लाता है — Start मेन्यू, टास्कबार, विंडोज़, File Explorer और आपकी प्रोडक्टिविटी के लिए कई उपयोगी ऐप्स के साथ।",
+      "id": "Memperkenalkan [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome), aplikasi Android yang kecil, ringan, dan cepat yang menghadirkan desktop frutiger aero Windows 7 ke layar beranda kamu, lengkap dengan menu Start, taskbar, jendela, File Explorer, dan banyak aplikasi berguna lainnya untuk produktivitasmu.",
+      "it": "Ecco [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome), una piccola app Android leggera e veloce che porta il desktop frutiger aero di Windows 7 sulla tua schermata Home, con menu Start, barra delle applicazioni, finestre, Esplora file e tante altre app utili per la tua produttività.",
+      "ja": "[Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome) のご紹介。Windows 7 の frutiger aero デスクトップをホーム画面に再現する、小さくて軽快な Android アプリです。スタートメニュー、タスクバー、ウィンドウ、エクスプローラー、その他便利なアプリも多数そろっています。",
+      "pl": "Przedstawiamy [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome) — małą, lekką i szybką aplikację na Androida, która przenosi pulpit frutiger aero z Windows 7 na twój ekran główny: menu Start, pasek zadań, okna, Eksplorator plików i wiele innych przydatnych aplikacji zwiększających produktywność.",
+      "pt": "Apresentamos o [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome), um app Android pequeno, leve e rápido que traz a área de trabalho frutiger aero do Windows 7 para a sua tela inicial, com menu Iniciar, barra de tarefas, janelas, Explorador de Arquivos e muitos outros apps úteis para a sua produtividade.",
+      "ru": "Представляем [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome) — небольшое, лёгкое и быстрое Android-приложение, которое переносит рабочий стол Windows 7 в стиле frutiger aero на ваш домашний экран: меню «Пуск», панель задач, окна, Проводник и множество других полезных приложений для продуктивности.",
+      "th": "ขอแนะนำ [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome) แอป Android ที่เล็ก เบา และเร็ว ซึ่งนำเดสก์ท็อปสไตล์ frutiger aero ของ Windows 7 มาไว้บนหน้าจอหลักของคุณ พร้อมเมนู Start, แถบงาน, หน้าต่าง, File Explorer และแอปที่มีประโยชน์อีกมากมายเพื่อการทำงานของคุณ",
+      "tr": "Karşınızda [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome): Windows 7'nin frutiger aero masaüstünü ana ekranınıza getiren küçük, hafif ve hızlı bir Android uygulaması. Başlat menüsü, görev çubuğu, pencereler, Dosya Gezgini ve üretkenliğiniz için daha birçok kullanışlı uygulamayla birlikte.",
+      "uk": "Представляємо [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome) — невеликий, легкий і швидкий застосунок для Android, який переносить робочий стіл Windows 7 у стилі frutiger aero на ваш головний екран: меню «Пуск», панель завдань, вікна, Провідник і багато інших корисних програм для продуктивності.",
+      "vi": "Giới thiệu [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome), một ứng dụng Android nhỏ gọn, nhẹ và nhanh, mang desktop frutiger aero của Windows 7 lên màn hình chính của bạn, với menu Start, thanh tác vụ, cửa sổ, File Explorer và nhiều ứng dụng hữu ích khác cho công việc của bạn.",
+      "zh-CN": "隆重推出 [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome)，一款小巧、轻量且快速的 Android 应用，把 Windows 7 的 frutiger aero 桌面带到你的主屏幕，包含开始菜单、任务栏、窗口、文件资源管理器，以及更多提升效率的实用应用。",
+      "zh-TW": "隆重推出 [Aero Home](https://play.google.com/store/apps/details?id=com.visnalize.aerohome)，一款小巧、輕量又快速的 Android 應用程式，把 Windows 7 的 frutiger aero 桌面帶到你的主畫面，包含開始功能表、工作列、視窗、檔案總管，以及更多提升效率的實用應用程式。"
+    },
+    "to": "2027-01-31",
+    "target": {
+      "platform": [
+        "android"
+      ]
+    }
+  },
+  {
     "id": "regional-pricing",
     "type": "success",
     "title": {
