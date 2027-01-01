@@ -46,6 +46,31 @@ body:
       placeholder: The Windows XP theme is out. [See it](https://visnalize.com).
     validations:
       required: true
+  - type: markdown
+    attributes:
+      value: |
+        ### App promo
+
+        A button makes the entry a promo: the app shows one promo per session, the newest first.
+        App versions up to 4.9.0 show neither the picture nor the button, so keep a link in the body.
+  - type: input
+    id: image
+    attributes:
+      label: Image
+      description: Link to a square picture, 96px or larger, shown in place of the type icon. Put the file in `news/images/`.
+      placeholder: https://cdn.jsdelivr.net/gh/Visnalize/win7-simu@main/news/images/aero-home.png
+  - type: input
+    id: action-label
+    attributes:
+      label: Button text
+      description: Written in English. It is translated into every other locale for you.
+      placeholder: Get the app
+  - type: input
+    id: action-url
+    attributes:
+      label: Button link
+      description: Required when the button has text.
+      placeholder: https://play.google.com/store/apps/details?id=com.visnalize.aerohome
   - type: input
     id: from
     attributes:

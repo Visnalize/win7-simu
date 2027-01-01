@@ -38,6 +38,9 @@ const FIELDS = {
   Type: "type",
   Title: "title",
   Body: "body",
+  Image: "image",
+  "Button text": "actionLabel",
+  "Button link": "actionUrl",
   "Start date": "from",
   "End date": "to",
   Platforms: "platform",
@@ -103,7 +106,11 @@ function checkVersion(value, label) {
   if (!/^\d+\.\d+\.\d+$/.test(value)) fail(`${label} must look like 1.9.0, got "${value}".`);
 }
 
-/** Turn the parsed form fields into a feed entry whose title and body are still English-only. */
+function checkUrl(value, label) {
+  if (!/^https:\/\/\S+$/.test(value)) fail(`${label} must be an https link, got "${value}".`);
+}
+
+/** Turn the parsed form fields into a feed entry whose text is still English-only. */
 export function buildEntry(fields) {
   const id = (fields.id ?? "").trim();
   if (!/^[a-z0-9][a-z0-9-]*$/.test(id)) fail(`ID must be lowercase letters, digits and dashes, got "${id}".`);
@@ -118,6 +125,20 @@ export function buildEntry(fields) {
   if (!body) fail("Body is required.");
 
   const entry = { id, type, title: { en: title }, body: { en: body } };
+
+  const image = (fields.image ?? "").trim();
+  if (image) {
+    checkUrl(image, "Image");
+    entry.image = image;
+  }
+
+  const actionLabel = (fields.actionLabel ?? "").trim();
+  const actionUrl = (fields.actionUrl ?? "").trim();
+  if (Boolean(actionLabel) !== Boolean(actionUrl)) fail("A button needs both a text and a link.");
+  if (actionUrl) {
+    checkUrl(actionUrl, "Button link");
+    entry.action = { label: { en: actionLabel }, url: actionUrl };
+  }
 
   const from = (fields.from ?? "").trim();
   const to = (fields.to ?? "").trim();

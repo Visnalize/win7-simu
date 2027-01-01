@@ -1,5 +1,5 @@
 // Entry point for the "Add notification" workflow. Reads the rendered issue form from the
-// environment, translates the English title and body, and rewrites news/feed.json.
+// environment, translates its English text, and rewrites news/feed.json.
 //
 // Usage: ISSUE_BODY=... node .github/scripts/add-notification.mjs
 
@@ -23,7 +23,7 @@ Keep markdown syntax, every URL, product names and version numbers exactly as th
 Translate only the words a reader sees.`;
 
 /** Translate with Claude. One request covers every locale, which keeps the wording consistent. */
-async function translateWithClaude(title, body) {
+async function translateWithClaude(text) {
   const { default: Anthropic } = await import("@anthropic-ai/sdk");
   const client = new Anthropic();
 
@@ -35,8 +35,8 @@ async function translateWithClaude(title, body) {
   const schema = {
     type: "object",
     additionalProperties: false,
-    properties: { title: localeStrings, body: structuredClone(localeStrings) },
-    required: ["title", "body"],
+    properties: Object.fromEntries(Object.keys(text).map((name) => [name, structuredClone(localeStrings)])),
+    required: Object.keys(text),
   };
 
   const response = await client.messages.create({
@@ -46,7 +46,7 @@ async function translateWithClaude(title, body) {
     messages: [
       {
         role: "user",
-        content: `Translate this notification into every locale of the schema.\n\nTitle: ${title}\n\nBody:\n${body}`,
+        content: `Translate each field of this notification into every locale of the schema. "button", if present, is a short button label.\n\n${JSON.stringify(text, null, 2)}`,
       },
     ],
     output_config: { format: { type: "json_schema", schema } },
@@ -54,9 +54,9 @@ async function translateWithClaude(title, body) {
 
   if (response.stop_reason === "refusal") throw new Error("Claude declined to translate this notification.");
 
-  const text = response.content.find((block) => block.type === "text");
-  if (!text) throw new Error("Claude returned no text to parse.");
-  return JSON.parse(text.text);
+  const reply = response.content.find((block) => block.type === "text");
+  if (!reply) throw new Error("Claude returned no text to parse.");
+  return JSON.parse(reply.text);
 }
 
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
@@ -81,32 +81,33 @@ async function translateLine(line, locale) {
  * Translate with the keyless Google endpoint. It takes one short request at a time, so the text is
  * sent line by line — that keeps every request small and leaves list markers and blank lines in place.
  */
-async function translateWithGoogle(title, body) {
-  const masked = { title: maskLinks(title), body: maskLinks(body) };
-  const out = { title: {}, body: {} };
+async function translateWithGoogle(text) {
+  const out = {};
 
-  for (const { key, translate } of LOCALES) {
-    out.title[key] = unmaskLinks(await translateLine(masked.title.masked, translate), masked.title.urls);
-    await wait(200);
+  for (const [name, value] of Object.entries(text)) {
+    const { masked, urls } = maskLinks(value);
+    out[name] = {};
 
-    const lines = [];
-    for (const line of masked.body.masked.split("\n")) {
-      lines.push(line.trim() ? unmaskLinks(await translateLine(line, translate), masked.body.urls) : line);
-      await wait(200);
+    for (const { key, translate } of LOCALES) {
+      const lines = [];
+      for (const line of masked.split("\n")) {
+        lines.push(line.trim() ? unmaskLinks(await translateLine(line, translate), urls) : line);
+        await wait(200);
+      }
+      out[name][key] = lines.join("\n");
     }
-    out.body[key] = lines.join("\n");
   }
 
   return out;
 }
 
-async function translate(title, body) {
-  if (!process.env.ANTHROPIC_API_KEY) return { via: "Google Translate", ...(await translateWithGoogle(title, body)) };
+async function translate(text) {
+  if (!process.env.ANTHROPIC_API_KEY) return { via: "Google Translate", translated: await translateWithGoogle(text) };
   try {
-    return { via: `Claude (${MODEL})`, ...(await translateWithClaude(title, body)) };
+    return { via: `Claude (${MODEL})`, translated: await translateWithClaude(text) };
   } catch (error) {
     console.warn(`Claude translation failed (${error.message}), falling back to Google Translate.`);
-    return { via: "Google Translate", ...(await translateWithGoogle(title, body)) };
+    return { via: "Google Translate", translated: await translateWithGoogle(text) };
   }
 }
 
@@ -115,14 +116,15 @@ async function report(name, value) {
 }
 
 const entry = buildEntry(parseIssueForm(process.env.ISSUE_BODY));
-const translated = await translate(entry.title[SOURCE_LOCALE], entry.body[SOURCE_LOCALE]);
+const localized = { title: entry.title, body: entry.body, ...(entry.action && { button: entry.action.label }) };
+const source = Object.fromEntries(Object.entries(localized).map(([name, value]) => [name, value[SOURCE_LOCALE]]));
+const { via, translated } = await translate(source);
 
-Object.assign(entry.title, translated.title);
-Object.assign(entry.body, translated.body);
+for (const [name, value] of Object.entries(localized)) Object.assign(value, translated[name]);
 
 const feed = JSON.parse(await readFile(FEED_PATH, "utf8"));
 await writeFile(FEED_PATH, `${JSON.stringify(updateFeed(feed, entry), null, 2)}\n`);
 
 await report("id", entry.id);
-await report("translator", translated.via);
-console.log(`Added "${entry.id}" to ${FEED_PATH}, translated with ${translated.via}.`);
+await report("translator", via);
+console.log(`Added "${entry.id}" to ${FEED_PATH}, translated with ${via}.`);
