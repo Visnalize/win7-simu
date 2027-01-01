@@ -149,3 +149,25 @@ test("updateFeed caps the feed and drops the oldest entries", () => {
 test("updateFeed refuses to reuse an id", () => {
   assert.throws(() => updateFeed([{ id: "taken" }], { id: "taken" }, "2026-09-05"), /already has an entry/);
 });
+
+test("parseIssueForm reads the promo fields", () => {
+  const fields = parseIssueForm(
+    ["### Image", "", "https://a.b/c.png", "", "### Button text", "", "Get the app", "", "### Button link", "", "https://a.b"].join("\n"),
+  );
+
+  assert.deepEqual(fields, { image: "https://a.b/c.png", actionLabel: "Get the app", actionUrl: "https://a.b" });
+});
+
+test("buildEntry adds the picture and the button of a promo", () => {
+  const entry = buildEntry(form({ image: "https://a.b/c.png", actionLabel: "Get the app", actionUrl: "https://a.b" }));
+
+  assert.equal(entry.image, "https://a.b/c.png");
+  assert.deepEqual(entry.action, { label: { en: "Get the app" }, url: "https://a.b" });
+});
+
+test("buildEntry refuses half a button and links that are not https", () => {
+  assert.throws(() => buildEntry(form({ actionLabel: "Get the app" })), /both a text and a link/);
+  assert.throws(() => buildEntry(form({ actionUrl: "https://a.b" })), /both a text and a link/);
+  assert.throws(() => buildEntry(form({ actionLabel: "Go", actionUrl: "javascript:alert(1)" })), /https link/);
+  assert.throws(() => buildEntry(form({ image: "c.png" })), /https link/);
+});

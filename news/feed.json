@@ -53,6 +53,33 @@
       "platform": [
         "android"
       ]
+    },
+    "image": "https://cdn.jsdelivr.net/gh/Visnalize/win7-simu@main/news/images/aero-home.png",
+    "action": {
+      "label": {
+        "en": "Get the app",
+        "ar": "احصل على التطبيق",
+        "bn": "অ্যাপটি নিন",
+        "ca": "Obtén l'app",
+        "de": "App holen",
+        "es": "Obtener la app",
+        "fa": "دریافت برنامه",
+        "fr": "Obtenir l'appli",
+        "hi": "ऐप पाएं",
+        "id": "Dapatkan aplikasi",
+        "it": "Scarica l'app",
+        "ja": "アプリを入手",
+        "pl": "Pobierz aplikację",
+        "pt": "Obter a app",
+        "ru": "Скачать",
+        "th": "ดาวน์โหลดแอป",
+        "tr": "Uygulamayı edinin",
+        "uk": "Завантажити",
+        "vi": "Tải ứng dụng",
+        "zh-CN": "获取应用",
+        "zh-TW": "取得應用程式"
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.visnalize.aerohome"
     }
   },
   {
@@ -162,6 +189,32 @@
     },
     "target": {
       "minVersion": "4.8.1"
+    },
+    "action": {
+      "label": {
+        "en": "Read more",
+        "ar": "اقرأ المزيد",
+        "bn": "আরও পড়ুন",
+        "ca": "Més informació",
+        "de": "Mehr erfahren",
+        "es": "Más información",
+        "fa": "بیشتر بخوانید",
+        "fr": "En savoir plus",
+        "hi": "और पढ़ें",
+        "id": "Selengkapnya",
+        "it": "Scopri di più",
+        "ja": "詳しく見る",
+        "pl": "Czytaj więcej",
+        "pt": "Saber mais",
+        "ru": "Подробнее",
+        "th": "อ่านเพิ่มเติม",
+        "tr": "Devamını oku",
+        "uk": "Докладніше",
+        "vi": "Xem thêm",
+        "zh-CN": "了解更多",
+        "zh-TW": "瞭解更多"
+      },
+      "url": "https://visnalize.com/blog/win7-simu-supporter"
     }
   },
   {
@@ -268,6 +321,33 @@
       "vi": "Bạn có biết chúng tôi còn làm một ứng dụng retro khác biến điện thoại của bạn thành chiếc Nokia cổ điển? Nó có tên Brick 1100. Xem tại đây: https://get.brick1100.app/go",
       "zh-CN": "你知道吗？我们还做了另一款复古应用，能把你的智能手机变成经典诺基亚。它叫 Brick 1100。点这里看看： https://get.brick1100.app/go",
       "zh-TW": "你知道嗎？我們還做了另一款復古應用程式，能把你的智慧型手機變成經典 Nokia。它叫 Brick 1100。來這裡看看： https://get.brick1100.app/go"
+    },
+    "image": "https://cdn.jsdelivr.net/gh/Visnalize/win7-simu@main/news/images/brick-1100.png",
+    "action": {
+      "label": {
+        "en": "Get the app",
+        "ar": "احصل على التطبيق",
+        "bn": "অ্যাপটি নিন",
+        "ca": "Obtén l'app",
+        "de": "App holen",
+        "es": "Obtener la app",
+        "fa": "دریافت برنامه",
+        "fr": "Obtenir l'appli",
+        "hi": "ऐप पाएं",
+        "id": "Dapatkan aplikasi",
+        "it": "Scarica l'app",
+        "ja": "アプリを入手",
+        "pl": "Pobierz aplikację",
+        "pt": "Obter a app",
+        "ru": "Скачать",
+        "th": "ดาวน์โหลดแอป",
+        "tr": "Uygulamayı edinin",
+        "uk": "Завантажити",
+        "vi": "Tải ứng dụng",
+        "zh-CN": "获取应用",
+        "zh-TW": "取得應用程式"
+      },
+      "url": "https://get.brick1100.app/go"
     }
   },
   {
